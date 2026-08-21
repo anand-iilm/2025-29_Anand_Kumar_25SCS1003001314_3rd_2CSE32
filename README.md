@@ -30,7 +30,7 @@ The internship combines self-paced Cisco Networking Academy coursework with a co
 | **Academic Batch** | 2025 – 2029 |
 | **Department / School** | School of Computer Science and Engineering (SCSE) |
 | **University** | **IILM University, Greater Noida, Uttar Pradesh** |
-| **Internship Domain** | Cybersecurity & Network Infrastructure |
+| **Internship Domain** | Cybersecurity |
 | **Mentors / Instructors** | Mr. Abhinav Raghav, Ms. Swati Vashisht |
 
 ---
