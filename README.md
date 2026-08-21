@@ -38,10 +38,10 @@ The internship combines self-paced Cisco Networking Academy coursework with a co
 ## 📂 Repository Structure & Deliverables
 
 ```
-├── 📄 Internship_Report.pdf                 # Comprehensive Report (Prescribed IILM Format, 2026-27)
-├── 📊 Internship_Presentation.pdf           # Project & Internship Evaluation Slides
-├── 📜 Internship_Completion_Certificate.pdf  # Compiled Cisco Networking Academy Certificates
-└── 🔗 README.md                             # Repository Overview & Documentation
+├── 📄 Internship_Report_Anand_Kumar(1314).pdf                 # Comprehensive Report (Prescribed IILM Format, 2026-27)
+├── 📊 Internship_PPT_Anand_Kumar(1314).pdf                    # Project & Internship Evaluation Slides
+├── 📜 Internship_Completion_Certificate_Anand_Kumar(1314)     # Compiled Cisco Networking Academy Certificates
+└── 🔗 README.md                                               # Repository Overview & Documentation
 ```
 
 ### 📄 File Descriptions
