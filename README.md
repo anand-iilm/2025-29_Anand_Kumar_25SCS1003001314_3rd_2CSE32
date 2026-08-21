@@ -1,4 +1,5 @@
 # 🛡️ Cisco Virtual Internship Program (VIP) 2026 — Cybersecurity
+<img width="200" height="200" alt="logo-iilm-greater-noida" src="https://github.com/user-attachments/assets/b04fe909-52d0-4edb-a47e-dc0b9432c9ed" />
 
 [![IILM University](https://img.shields.io/badge/Institution-IILM%20University%2C%20Greater%20Noida-003366?style=for-the-badge&logo=education)](https://iilm.edu/)
 [![Cisco NetAcad](https://img.shields.io/badge/Program-Cisco%20Networking%20Academy-1BA0D7?style=for-the-badge&logo=cisco)](https://www.netacad.com/)
@@ -47,9 +48,9 @@ The internship combines self-paced Cisco Networking Academy coursework with a co
 
 | Artifact Name | Description | Format / Status |
 | :--- | :--- | :--- |
-| [**`Internship_Report.pdf`**](./Internship_Report.pdf) | Full academic report adhering to the prescribed IILM 2026–27 format. Details the problem statement, hybrid topology design, routing isolation matrices, zero-trust framework, attack-scenario validations, and references. | PDF (Official IILM Format) |
-| [**`Internship_Presentation.pdf`**](./Internship_Presentation.pdf) | Slide deck presented during academic evaluation covering program scope, completed modules, network topology, routing tables, and threat containment. | PDF (Presentation Slides) |
-| [**`Internship_Completion_Certificate.pdf`**](./Internship_Completion_Certificate.pdf) | Official certificates awarded by Cisco Networking Academy and IILM University for completed core modules. | PDF (Verified Certificates) |
+| [**`Internship_Report_Anand_Kumar(1314).pdf`**](./Internship_Report_Anand_Kumar(1314).pdf) | Full academic report adhering to the prescribed IILM 2026–27 format. Details the problem statement, hybrid topology design, routing isolation matrices, zero-trust framework, attack-scenario validations, and references. | PDF (Official IILM Format) |
+| [**`Internship_PPT_Anand_Kumar(1314).pdf`**](./Internship_PPT_Anand_Kumar(1314).pdf) | Slide deck presented during academic evaluation covering program scope, completed modules, network topology, routing tables, and threat containment. | PDF (Presentation Slides) |
+| [**`Internship_Completion_Certificate_Anand_Kumar(1314).pdf`**](./Internship_Completion_Certificate_Anand_Kumar(1314).pdf) | Official certificates awarded by Cisco Networking Academy and IILM University for completed core modules. | PDF (Verified Certificates) |
 
 ---
 
@@ -161,7 +162,7 @@ The architecture was rigorously validated against two simulated attack vectors t
 
 The complete technical assets, including IaC templates, routing tables, security group matrices, Kubernetes manifests, and a 7-day build log are maintained in the dedicated technical repository:
 
-👉 **[GitHub: Hybrid Data Center Security Architecture](https://github.com/anandkr30-glitch/Hybrid-data-center-security-architecture-)** *(or [anand-iilm Mirror](https://github.com/anand-iilm/Hybrid-data-center-security-architecture))*
+👉 **[GitHub: Hybrid Data Center Security Architecture](https://github.com/anand-iilm/Hybrid-data-center-security-architecture)**
 
 ---
 
