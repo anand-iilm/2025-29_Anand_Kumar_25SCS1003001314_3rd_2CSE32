@@ -4,6 +4,7 @@
 [![IILM University](https://img.shields.io/badge/Institution-IILM%20University%2C%20Greater%20Noida-003366?style=for-the-badge&logo=education)](https://iilm.edu/)
 [![Cisco NetAcad](https://img.shields.io/badge/Program-Cisco%20Networking%20Academy-1BA0D7?style=for-the-badge&logo=cisco)](https://www.netacad.com/)
 [![Academic Year](https://img.shields.io/badge/Academic%20Year-2026--27-orange?style=for-the-badge)](https://iilm.edu/)
+[![Batch](https://img.shields.io/badge/Academic%20Year-2025--29-orange?style=for-the-badge)](https://iilm.edu/)
 [![Status](https://img.shields.io/badge/Status-Ongoing%20%7C%20Submitted-brightgreen?style=for-the-badge)](https://github.com/)
 
 > **Summer Internship Submission Repository — Academic Year 2026–27**  
