@@ -173,7 +173,7 @@ The complete technical assets, including IaC templates, routing tables, security
 | **Internship Commencement** | 01 June 2026 | Completed |
 | **Completion of Packet Tracer Modules** | 16 – 17 June 2026 | Completed |
 | **Completion of Cybersecurity Essentials** | 17 June 2026 | Completed |
-| **Industry Mentorship Session** | 17 July 2026 / 17 August 2026 | Completed |
+| **Industry Mentorship Session** | 17 August 2026 | Completed |
 | **Report & Deliverable Submission** | 28 August 2026 | Submitted |
 | **Final Certificate Issuance** | Post-Evaluation | Pending |
 
